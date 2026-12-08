@@ -1,0 +1,31 @@
+{
+  "fecha_utc": "2026-12-02T13:54:38.620669+00:00",
+  "python": "3.12.16",
+  "sistema": "Windows",
+  "sqlite": "3.53.1",
+  "paquetes": 100,
+  "reservas": 500,
+  "repeticiones": 5,
+  "limite_segundos": 2,
+  "muestras_segundos": {
+    "consultar_paquetes": [
+      0.009184800001094118,
+      0.005156300001544878,
+      0.004588800002238713,
+      0.004146100007346831,
+      0.003631699990364723
+    ],
+    "consultar_historial": [
+      0.005853199996636249,
+      0.005729500000597909,
+      0.006694899988360703,
+      0.004171900000073947,
+      0.0044978000078117475
+    ]
+  },
+  "maximos_segundos": {
+    "consultar_paquetes": 0.009184800001094118,
+    "consultar_historial": 0.006694899988360703
+  },
+  "cumple_RNF_06_en_este_equipo": true
+}

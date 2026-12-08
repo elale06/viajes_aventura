@@ -1,0 +1,3 @@
+# Python 3.10 o posterior. Servidor MySQL con motor InnoDB.
+# Instalar con: python -m pip install -r requerimientos.txt
+PyMySQL>=1.1.2,<2

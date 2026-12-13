@@ -14,7 +14,7 @@ La conexion utiliza por defecto 127.0.0.1:3306, usuario root y base viajes_avent
 
 ## Primer inicio y acceso por rol
 
-Si no existe administrador, el sistema solicita crear la primera cuenta administradora con nombre, correo y contrasena de 12 a 128 caracteres. Si ya existe, conserva esa cuenta y muestra directamente las opciones de acceso.
+Si no existe administrador, el sistema solicita crear la primera cuenta administradora con nombre, correo y contrasena de 8 a 128 caracteres. Si ya existe, conserva esa cuenta y muestra directamente las opciones de acceso.
 
 El menu principal permite:
 
